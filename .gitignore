@@ -1,0 +1,25 @@
+# Enviroments
+*.env
+*.env.*
+!*.env.example
+
+# Secrets & data
+*.secrets/
+*.secrets
+data/
+
+
+# Logs
+*.log
+
+# folders
+bin/
+obj/
+.atl/
+
+# IDEs
+*.user
+.idea/
+.vscode/
+.zed/
+!.zed/debug.json.example

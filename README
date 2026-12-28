@@ -1,0 +1,52 @@
+# Portfolio
+
+Simple web page to show my projects, basic information and show about me.
+
+## Architecture
+
+first, the tech stack used is:
+- .Net 10
+- Blazor WebAssembly
+- Docker
+- MongoDB
+
+The db is managed in a docker container. The deployment is done using docker, running in my personal server.
+
+---
+## Structure
+
+Separed in two projects (Server and Client), made by the default template of Blazor WebAssembly.
+
+```
+Portfolio/
+├── Portfolio
+│   ├── appsettings.Development.json
+│   ├── appsettings.json
+│   ├── Components/
+│   │    ├── Layout/ 
+│   │    ├── Pages/ 
+│   │    ├── _Imports.razor/ 
+│   │    ├── App.razor/ 
+│   │    └── Routes.razor/ 
+│   ├── Portfolio.csproj
+│   ├── Program.cs
+│   ├── Properties/
+│   └── wwwroot/
+│
+├── Portfolio.Client
+│   ├── Components/
+│   │    ├── Components/ 
+│   │    └── Pages/
+│   ├── _Imports.razor
+│   ├── Portfolio.Client.csproj
+│   ├── Program.cs
+│   └── wwwroot/
+│
+├── .gitignore
+├── CLAUDE.md
+├── docker-compose.yml
+├── Portfolio.sln
+└── README
+```
+
+---
