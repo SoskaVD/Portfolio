@@ -1,15 +1,17 @@
 public class Profile
 {
-    public string about;
-    public List<string> abilities;
-    public List<string> languages;
-    public string recidency;
-    public DateOnly birthday;
-    public string status;
-    public string email;
-    public string phone;
+    public string ID { get; set; }
+    public string About { get; set; }
+    public List<string> Abilities { get; set; }
+    public List<string> Languages { get; set; }
+    public string Recidency { get; set; }
+    public DateOnly Birthday { get; set; }
+    public string Status { get; set; }
+    public string Email { get; set; }
+    public string Phone { get; set; }
 
     public Profile(
+        string ID,
         string about,
         List<string> abilities,
         List<string> languages,
@@ -25,14 +27,15 @@ public class Profile
             throw new ArgumentException("The about can't not be null or empty");
         }
 
-        this.about = about;
-        this.abilities = abilities;
-        this.languages = languages;
-        this.recidency = recidency;
-        this.birthday = birthday;
-        this.status = status;
-        this.email = email;
-        this.phone = phone;
+        this.ID = ID;
+        this.About = about;
+        this.Abilities = abilities;
+        this.Languages = languages;
+        this.Recidency = recidency;
+        this.Birthday = birthday;
+        this.Status = status;
+        this.Email = email;
+        this.Phone = phone;
     }
 }
 
