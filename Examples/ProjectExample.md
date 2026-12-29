@@ -6,7 +6,7 @@
 ---
 ProjectRepo: github.com
 ProjectURL: Can be null
-XProprties: another
+ProjectImage: imagePath
 
 ---
 
