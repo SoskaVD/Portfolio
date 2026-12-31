@@ -1,6 +1,6 @@
 public class Project
 {
-    public string ID { get; set; }
+    public string Id { get; set; }
     public string Slug { get; set; }
     public string ImageRoute { get; set; }
     public string Title { get; set; }
@@ -10,19 +10,19 @@ public class Project
     public string? ProjectLink { get; set; }
 
     public Project(
-        string ID,
+        string Id,
         string slug,
         string imageRoute,
         string title,
         string description,
         List<string> tags,
-        string repoLink,
-        string projectLink
+        string? repoLink,
+        string? projectLink
     )
     {
-        if (string.IsNullOrEmpty(title) || string.IsNullOrEmpty(description))
+        if (string.IsNullOrEmpty(title) || string.IsNullOrEmpty(description) || string.IsNullOrEmpty(slug))
         {
-            throw new ArgumentException("title and description can't be null or Empty");
+            throw new ArgumentException("title, description and slug can't be null or Empty");
         }
 
         this.ImageRoute = imageRoute;
@@ -31,7 +31,7 @@ public class Project
         this.Tags = tags;
         this.RepoLink = repoLink;
         this.ProjectLink = projectLink;
-        this.ID = ID;
+        this.Id = Id;
         this.Slug = slug;
     }
 }
