@@ -5,7 +5,7 @@ Simple web page to show my projects, basic information and show about me.
 ## Architecture
 
 first, the tech stack used is:
-- .Net 10
+- .Net 11
 - Blazor WebAssembly
 - Docker
 - MongoDB
@@ -22,12 +22,15 @@ Portfolio/
 ├── Portfolio
 │   ├── appsettings.Development.json
 │   ├── appsettings.json
-│   ├── Components/
+│   ├── Components/                     # UI
 │   │    ├── Layout/ 
 │   │    ├── Pages/ 
 │   │    ├── _Imports.razor/ 
 │   │    ├── App.razor/ 
 │   │    └── Routes.razor/ 
+│   ├── Services/                       # Logic rules
+│   ├── Data/                           # DB access
+│   ├── Models/                         # Project, Profile
 │   ├── Portfolio.csproj
 │   ├── Program.cs
 │   ├── Properties/
